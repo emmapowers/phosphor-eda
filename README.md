@@ -39,7 +39,7 @@ If you already have Node.js and npm, the Skills CLI can install the skill for Cl
 GitHub Copilot, and many other agents:
 
 ```shell
-npx skills add phosphor-tools/phosphor-eda --skill phosphor-eda --global
+npx skills add emmapowers/phosphor-eda --skill phosphor-eda --global
 ```
 
 #### Claude Code
@@ -47,7 +47,7 @@ npx skills add phosphor-tools/phosphor-eda --skill phosphor-eda --global
 Run these commands inside Claude Code:
 
 ```text
-/plugin marketplace add phosphor-tools/phosphor-eda
+/plugin marketplace add emmapowers/phosphor-eda
 /plugin install phosphor-eda@phosphor-tools
 ```
 
@@ -57,7 +57,7 @@ Paste this request into Codex:
 
 ```text
 Install the phosphor-eda skill from
-https://github.com/phosphor-tools/phosphor-eda/tree/main/skills/phosphor-eda
+https://github.com/emmapowers/phosphor-eda/tree/main/skills/phosphor-eda
 ```
 
 ### 4. Try it
