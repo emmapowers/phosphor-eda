@@ -22,8 +22,8 @@ dependencies = [
 phosphor-eda = "phosphor_eda.cli:main"
 
 [project.urls]
-Repository = "https://github.com/phosphor-tools/phosphor-eda"
-Issues = "https://github.com/phosphor-tools/phosphor-eda/issues"
+Repository = "https://github.com/emmapowers/phosphor-eda"
+Issues = "https://github.com/emmapowers/phosphor-eda/issues"
 
 [build-system]
 requires = ["hatchling"]

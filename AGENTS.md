@@ -54,7 +54,7 @@ uv build --no-sources
 
 - `pyproject.toml` and `uv.lock` are the dependency and package metadata sources of truth.
 - Keep fixture submodules out of built distributions.
-- Depot CI lives in `.depot/workflows/ci.yml`.
+- CI lives in `.github/workflows/ci.yml`.
 - `.github/workflows/publish.yml` publishes through PyPI Trusted Publishing when a GitHub Release
   tag exactly matches the project version. Do not publish or create a release unless asked.
 
